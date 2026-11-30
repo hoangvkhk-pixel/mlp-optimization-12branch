@@ -1,0 +1,32 @@
+[
+ {
+  "model": "MLP",
+  "n_train": 1000,
+  "fit_seconds": 53,
+  "params": 187462,
+  "mae_cx": 0.00496,
+  "mae_cy": 0.07037,
+  "mae_K": 3.403,
+  "r2_K": 0.9293
+ },
+ {
+  "model": "MLP",
+  "n_train": 3000,
+  "fit_seconds": 83,
+  "params": 187462,
+  "mae_cx": 0.00233,
+  "mae_cy": 0.03369,
+  "mae_K": 1.166,
+  "r2_K": 0.9912
+ },
+ {
+  "model": "MLP",
+  "n_train": 20000,
+  "fit_seconds": 246,
+  "params": 187462,
+  "mae_cx": 0.00128,
+  "mae_cy": 0.02158,
+  "mae_K": 0.671,
+  "r2_K": 0.9971
+ }
+]

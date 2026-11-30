@@ -1,0 +1,103 @@
+{
+  "branches": [
+    {
+      "branch": "normal_1_1",
+      "last_generation": 159,
+      "evaluations": 11149,
+      "seconds_total": 41.0,
+      "resumed": false,
+      "best_fitness": 1051.874537385727
+    },
+    {
+      "branch": "normal_1_2",
+      "last_generation": 199,
+      "evaluations": 12597,
+      "seconds_total": 44.5,
+      "resumed": false,
+      "best_fitness": 1090.664112154196
+    },
+    {
+      "branch": "normal_1_3",
+      "last_generation": 184,
+      "evaluations": 12082,
+      "seconds_total": 42.1,
+      "resumed": false,
+      "best_fitness": 1058.6125702736306
+    },
+    {
+      "branch": "normal_2_1",
+      "last_generation": 108,
+      "evaluations": 8867,
+      "seconds_total": 27.2,
+      "resumed": false,
+      "best_fitness": 1060.0679550852021
+    },
+    {
+      "branch": "normal_2_2",
+      "last_generation": 171,
+      "evaluations": 11609,
+      "seconds_total": 39.7,
+      "resumed": false,
+      "best_fitness": 1087.215422978473
+    },
+    {
+      "branch": "normal_2_3",
+      "last_generation": 126,
+      "evaluations": 9742,
+      "seconds_total": 30.9,
+      "resumed": false,
+      "best_fitness": 1086.381467881128
+    },
+    {
+      "branch": "normal_3_1",
+      "last_generation": 73,
+      "evaluations": 6867,
+      "seconds_total": 19.9,
+      "resumed": false,
+      "best_fitness": 1071.5588245021238
+    },
+    {
+      "branch": "normal_3_2",
+      "last_generation": 81,
+      "evaluations": 7367,
+      "seconds_total": 21.6,
+      "resumed": false,
+      "best_fitness": 1083.32493328326
+    },
+    {
+      "branch": "normal_3_3",
+      "last_generation": 80,
+      "evaluations": 7306,
+      "seconds_total": 21.5,
+      "resumed": false,
+      "best_fitness": 1066.917223920984
+    },
+    {
+      "branch": "duck_1_x",
+      "last_generation": 76,
+      "evaluations": 7058,
+      "seconds_total": 21.2,
+      "resumed": false,
+      "best_fitness": 1070.2443469578213
+    },
+    {
+      "branch": "duck_2_x",
+      "last_generation": 72,
+      "evaluations": 6803,
+      "seconds_total": 20.6,
+      "resumed": false,
+      "best_fitness": 1057.0456822718622
+    },
+    {
+      "branch": "duck_3_x",
+      "last_generation": 90,
+      "evaluations": 7896,
+      "seconds_total": 25.6,
+      "resumed": false,
+      "best_fitness": 1076.218195220985
+    }
+  ],
+  "seconds_this_session": 356.0,
+  "seconds_all_sessions": 355.8,
+  "evaluations": 109343
+}

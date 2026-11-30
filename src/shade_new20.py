@@ -13,6 +13,18 @@ import m0_calc_new20 as m0
 import oper_ev_new20 as ev
 from new20_sizing_eval import pitch_damping_population
 from problem_v2_spec import INPUT_COLS_V2
+import new20_sizing_eval as _nse
+
+
+def _cy_for_penalty(P, cy):
+    """CL used in the lift-coefficient penalty. NEW20_CL_ON_REQUIRED=1: max(predicted CL at the trim point, required CL = 9.81*p0/q(V,H)),
+    so that the limit also applies to the lift coefficient required by the design vector. Default (0): the predicted CL only (original behaviour)."""
+    if os.environ.get("NEW20_CL_ON_REQUIRED", "0").strip().lower() not in {"1", "true", "yes", "on"}:
+        return cy
+    P = np.asarray(P, dtype=float)
+    ip, iv, ih = INPUT_COLS_V2.index("p0"), INPUT_COLS_V2.index("V"), INPUT_COLS_V2.index("H")
+    req = np.array([9.81 * P[i, ip] / _nse.ac.inputValuesAtmospheric(P[i, iv], P[i, ih]) for i in range(P.shape[0])], dtype=float)
+    return np.maximum(np.asarray(cy, dtype=float), req)
 
 
 def _ensure(path: Path) -> Path:
@@ -266,7 +278,7 @@ def SHADE_algorithm(des_var, const, epsilon, gen_path, cores, model_dir=None):
         obj, obj_name = _objective(calc)
         mz_omegaz = pitch_damping_population(Pg, info_aircraft)
         pen_components = ev.pen_components(
-            abs(calc[14]), calc[15], calc[16], calc[13], calc[20], calc[19], calc[21],
+            abs(calc[14]), calc[15], calc[16], _cy_for_penalty(Pg, calc[13]), calc[20], calc[19], calc[21],
             bias_mz, max_cy, min_delta, max_delta, min_alpha, max_alpha, min_A, max_A, mz_omegaz
         )
         psi = pen_components[0]
@@ -333,7 +345,7 @@ def SHADE_algorithm(des_var, const, epsilon, gen_path, cores, model_dir=None):
         obj_mut, _ = _objective(calc)
         mz_omegaz_mut = pitch_damping_population(P_cross, info_cross)
         pen_components_mut = ev.pen_components(
-            abs(calc[14]), calc[15], calc[16], calc[13], calc[20], calc[19], calc[21],
+            abs(calc[14]), calc[15], calc[16], _cy_for_penalty(P_cross, calc[13]), calc[20], calc[19], calc[21],
             bias_mz, max_cy, min_delta, max_delta, min_alpha, max_alpha, min_A, max_A, mz_omegaz_mut
         )
         psi_mut = pen_components_mut[0]
@@ -419,6 +431,10 @@ def SHADE_algorithm(des_var, const, epsilon, gen_path, cores, model_dir=None):
             info_to_FreeCAD = freecad_new
             break
         if max_generations and g >= max_generations:
+            info_to_FreeCAD = freecad_new
+            break
+        stop_evals = int(os.environ.get("SHADE_STOP_EVALS", "0"))  # stop after this number of evaluations (0: off); the population schedule keeps the reference budget
+        if stop_evals and num_eval_f >= stop_evals:
             info_to_FreeCAD = freecad_new
             break
 

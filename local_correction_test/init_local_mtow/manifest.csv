@@ -1,0 +1,13 @@
+problem,branch,mlp_best_obj,has_repaired,n
+mtow,normal_1_1,1049.409825698912,True,60
+mtow,normal_1_2,1095.979858208948,True,60
+mtow,normal_1_3,1058.018340404641,True,60
+mtow,normal_2_1,1061.497333703523,False,60
+mtow,normal_2_2,1091.250862089017,True,60
+mtow,normal_2_3,1082.262049312543,True,60
+mtow,normal_3_1,1057.198576983625,True,60
+mtow,normal_3_2,1085.110171699112,False,60
+mtow,normal_3_3,1059.251368484338,True,60
+mtow,duck_1_x,1075.754675204831,True,60
+mtow,duck_2_x,1066.526078996546,True,60
+mtow,duck_3_x,1087.131621343494,True,60

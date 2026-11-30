@@ -590,7 +590,13 @@ def avl_run(flight_cond, kk):
     with open(os.devnull, 'w')  as FNULL:
         try:
             process = subprocess.Popen([avl_path], stdin=subprocess.PIPE, stdout=FNULL, stderr=FNULL, shell=False, cwd=tmp_path)
-            process.communicate(bytes(comm_string, encoding='utf8'))
+            try:
+                process.communicate(bytes(comm_string, encoding='utf8'), timeout=120)
+            except subprocess.TimeoutExpired:  # avl.exe hung: kill it and drop any partial output, the caller repeats the call
+                process.kill()
+                process.communicate()
+                if os.path.exists(out_file):
+                    os.remove(out_file)
         except subprocess.CalledProcessError:
             print('ERROR')     
     geo_abs = os.path.join(tmp_path, geo_file)

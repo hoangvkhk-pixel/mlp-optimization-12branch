@@ -71,6 +71,7 @@ def pen_components(mz, mx_beta, my_beta, cy, delta, alpha, A, biaz_mz, max_cy,
     env = __import__("os").environ
     penalize_damp = env.get("NEW20_PENALIZE_MZ_OMEGAZ", "0").strip().lower() in {"1", "true", "yes", "on"}
     min_mz_omegaz = float(env.get("NEW20_MIN_MZ_OMEGAZ", "-5"))
+    beta_margin = float(env.get("NEW20_BETA_MARGIN", "0"))  # extra requirement mx_beta, my_beta <= -beta_margin (0: original constraint)
     if mz_omegaz is None:
         mz_omegaz = np.full(len(cy), -1.0e9, dtype=float)
     psi = []
@@ -84,7 +85,7 @@ def pen_components(mz, mx_beta, my_beta, cy, delta, alpha, A, biaz_mz, max_cy,
         pen_mz = 0.0
         if penalize_mz:
             pen_mz = max(0.0, abs(float(mz[i])) - biaz_mz)
-        pen_beta = max(0.0, float(mx_beta[i])) + max(0.0, float(my_beta[i]))
+        pen_beta = max(0.0, float(mx_beta[i]) + beta_margin) + max(0.0, float(my_beta[i]) + beta_margin)
         pen_cy = max(0.0, float(cy[i]) - max_cy)
         pen_alphadelta = 0.0
         pen_alphadelta += max(0.0, min_delta - float(delta[i]))

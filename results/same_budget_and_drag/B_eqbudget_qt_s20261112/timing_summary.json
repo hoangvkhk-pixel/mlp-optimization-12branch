@@ -1,0 +1,15 @@
+{
+  "branches": [
+    {
+      "branch": "duck_3_x",
+      "last_generation": 149,
+      "evaluations": 10746,
+      "seconds_total": 43.1,
+      "resumed": false,
+      "best_fitness": 66.79196345227473
+    }
+  ],
+  "seconds_this_session": 43.1,
+  "seconds_all_sessions": 43.1,
+  "evaluations": 10746
+}

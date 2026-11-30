@@ -36,8 +36,8 @@ if not defined OMP_NUM_THREADS set "OMP_NUM_THREADS=12"
 if not defined OPENBLAS_NUM_THREADS set "OPENBLAS_NUM_THREADS=12"
 if not defined MKL_NUM_THREADS set "MKL_NUM_THREADS=12"
 
-if not defined AERO_MODEL_DIR_NORMAL set "AERO_MODEL_DIR_NORMAL=models\aero_mlp_normal_macfix_300k"
-if not defined AERO_MODEL_DIR_DUCK set "AERO_MODEL_DIR_DUCK=models\aero_mlp_duck_macfix_300k"
+if not defined AERO_MODEL_DIR_NORMAL set "AERO_MODEL_DIR_NORMAL=models\aero_mlp_normal_merged_500k"
+if not defined AERO_MODEL_DIR_DUCK set "AERO_MODEL_DIR_DUCK=models\aero_mlp_duck_merged_500k"
 set "NEW20_MODEL_DIR_NORMAL=%AERO_MODEL_DIR_NORMAL%"
 set "NEW20_MODEL_DIR_DUCK=%AERO_MODEL_DIR_DUCK%"
 if not defined NEW20_POPULATION_BATCH (

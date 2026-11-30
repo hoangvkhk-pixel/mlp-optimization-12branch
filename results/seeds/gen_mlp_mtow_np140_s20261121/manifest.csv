@@ -1,0 +1,13 @@
+branch,backend,initial_population,output_dir
+normal_1_1,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_1_1_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_1_1
+normal_1_2,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_1_2_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_1_2
+normal_1_3,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_1_3_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_1_3
+normal_2_1,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_2_1_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_2_1
+normal_2_2,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_2_2_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_2_2
+normal_2_3,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_2_3_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_2_3
+normal_3_1,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_3_1_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_3_1
+normal_3_2,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_3_2_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_3_2
+normal_3_3,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\normal_3_3_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\normal_3_3
+duck_1_x,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\duck_1_x_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\duck_1_x
+duck_2_x,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\duck_2_x_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\duck_2_x
+duck_3_x,mlp,C:\Users\Admin\Desktop\aug500_portable_20261126\init_mtow_9\duck_3_x_initial_population_140.npy,C:\Users\Admin\Desktop\aug500_portable_20261126\gen_mlp_mtow_np140_s20261121\duck_3_x
